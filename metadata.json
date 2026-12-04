@@ -1,0 +1,6 @@
+{
+  "name": "BillEasy – Invoice Maker",
+  "description": "Create professional GST and non-GST invoices in seconds, download PDFs, share via WhatsApp, and track business payments.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
